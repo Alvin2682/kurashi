@@ -1,6 +1,6 @@
 # くらしガイド（React + Node.js + Firebase）
 
-外国人留学生向け生活情報 Web アプリ ／ ポートフォリオ制作Ⅱ ／ w250754 ZAY LIN NAUNG
+外国人留学生向け生活情報 Web アプリ ／ ポートフォリオ制作Ⅱ ／ ZAY LIN NAUNG
 
 ## 使っている技術
 | 技術 | 役割 | ファイル |
