@@ -1,0 +1,13 @@
+{
+  "name": "kurashi-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server/server.js",
+    "deploy": "npm run build && npx firebase-tools deploy"
+  },
+  "dependencies": { "react": "^19.2.0", "react-dom": "^19.2.0" },
+  "devDependencies": { "esbuild": "^0.28.0" }
+}
