@@ -7,7 +7,7 @@ import { saveFile } from "../lib/download.js";
 import { ItemList, Phrase, matches } from "../components.jsx";
 import Sections, { split, Info } from "../sections.jsx";
 const { CITY, PREF, GT, GC, GX, F, D, UI } = data;
-/* official 2027 calendar pages for the two areas whose data here ends in December 2026 */
+/* official calendar pages for the two areas whose data here ends in December 2027 */
 const NEXT = { "東京都世田谷区": "https://www.city.setagaya.lg.jp/02241/27859.html", "埼玉県川口市": "https://www.city.kawaguchi.lg.jp/soshiki/01100/040/4/2/3488.html" };
 const END = ["この サイトの データは この 月で 終わります。新しい 公式の カレンダーを 見て ください", "This site's data ends this month or has ended. Please check the new official calendar",
   "ဒီ site ရဲ့ data က ဒီလအထိပဲ ရှိပါတယ်။ တရားဝင် ပြက္ခဒိန်အသစ်ကို ကြည့်ပါ", "本网站的数据即将或已经结束。请查看新的官方日历", "Dữ liệu trên trang này sắp hết hoặc đã hết. Hãy xem lịch chính thức mới",
